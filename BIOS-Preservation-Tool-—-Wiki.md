@@ -1,5 +1,3 @@
-# BIOS Preservation Tool — Wiki
-
 Technical documentation for contributors and developers.
 
 ---
