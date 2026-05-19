@@ -1,5 +1,3 @@
-# Developer Notes
-
 Technical reference for contributors and anyone extending the tool. Assumes familiarity with the user-facing README.
 
 ← [Back to Wiki Home](Home)
