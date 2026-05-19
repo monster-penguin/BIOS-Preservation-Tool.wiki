@@ -1,5 +1,3 @@
-# Roadmap
-
 Planned improvements and agreed design decisions not yet implemented.
 
 ← [Back to Wiki Home](Home)
