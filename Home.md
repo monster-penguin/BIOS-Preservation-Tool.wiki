@@ -9,7 +9,7 @@ A Python tool for collecting, verifying, organising, and staging retro gaming BI
 ## Documentation
 
 ### User Guides
-- [Installation & Quick Start](Installation)
+- [Installation](%23Installation)
 - [How to Run](How-to-Run)
 - [Supported Platforms](Supported-Platforms)
 - [Core Concepts](Core-Concepts)
