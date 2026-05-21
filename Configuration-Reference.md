@@ -1,5 +1,3 @@
-# Configuration Reference
-
 ← [Back to Wiki Home](Home)
 
 ---
