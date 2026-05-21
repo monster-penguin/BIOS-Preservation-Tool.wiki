@@ -455,3 +455,7 @@ Two upstream patterns are currently known:
 ---
 
 ← [Back to Wiki Home](Home) | [Roadmap →](Roadmap)
+
+---
+
+> Documentation © monster-penguin, licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
