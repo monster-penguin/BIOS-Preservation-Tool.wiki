@@ -13,7 +13,7 @@ A Python tool for collecting, verifying, organising, and staging retro gaming BI
 - [How to Run](%23-How-to-Run)
 - [Supported Platforms](Supported-Platforms)
 - [Core Concepts](Core-Concepts)
-- [Workflow](Workflow)
+- [Workflow](%23-Workflow)
   - [Step 1 — Update](Workflow#step-1--update)
   - [Step 2 — Build](Workflow#step-2--build)
   - [Step 3 — Stage](Workflow#step-3--stage)
